@@ -9,3 +9,4 @@ crates/openshell-ocsf-validate/schemas/v*/** linguist-generated
 
 # Rendered Grafana dashboards (source lives in dashboards/*.libsonnet)
 deploy/openshell-mixin/build/dashboards/*.json linguist-generated
+.github/workflows/*.lock.yml linguist-generated=true
